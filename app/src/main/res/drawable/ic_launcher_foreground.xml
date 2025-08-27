@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Shopping Cart Icon -->
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M7,18c-1.1,0 -2,0.9 -2,2s0.9,2 2,2s2,-0.9 2,-2S8.1,18 7,18zM1,2v2h2l3.6,7.59l-1.35,2.45C5.04,14.29 5,14.63 5,15c0,1.1 0.9,2 2,2h12v-2H7.42c-0.14,0 -0.25,-0.11 -0.25,-0.25L7.17,14.75L8.1,13h7.45c0.75,0 1.41,-0.41 1.75,-1.03L21.7,4H5.21L4.27,2H1zM17,18c-1.1,0 -2,0.9 -2,2s0.9,2 2,2s2,-0.9 2,-2S18.1,18 17,18z"
+        android:scaleX="2.5"
+        android:scaleY="2.5"
+        android:translateX="30"
+        android:translateY="30"/>
+        
+    <!-- Question Mark -->
+    <path
+        android:fillColor="@color/secondary"
+        android:pathData="M11,18h2v-2h-2V18zM12,2C6.48,2 2,6.48 2,12s4.48,10 10,10s10,-4.48 10,-10S17.52,2 12,2zM13,16h-2v-6h2V16zM13,8h-2V6h2V8z"
+        android:scaleX="1.5"
+        android:scaleY="1.5"
+        android:translateX="66"
+        android:translateY="18"/>
+</vector>

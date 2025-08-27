@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">¿Qué Compramos Hoy?</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_lists">Mis Listas</string>
+    <string name="nav_products">Productos</string>
+    <string name="nav_stores">Tiendas</string>
+    <string name="nav_history">Historial</string>
+    
+    <!-- Main Screen -->
+    <string name="welcome_title">¡Bienvenido!</string>
+    <string name="welcome_subtitle">Organiza tus compras de manera inteligente</string>
+    <string name="quick_actions">Acciones Rápidas</string>
+    <string name="new_list">Nueva Lista</string>
+    <string name="view_lists">Ver Listas</string>
+    <string name="add_product">Añadir Producto</string>
+    <string name="find_stores">Buscar Tiendas</string>
+    
+    <!-- Lists -->
+    <string name="shopping_lists">Listas de Compras</string>
+    <string name="create_new_list">Crear Nueva Lista</string>
+    <string name="list_name">Nombre de la lista</string>
+    <string name="list_description">Descripción (opcional)</string>
+    <string name="save_list">Guardar Lista</string>
+    <string name="edit_list">Editar Lista</string>
+    <string name="delete_list">Eliminar Lista</string>
+    
+    <!-- Products -->
+    <string name="product_name">Nombre del producto</string>
+    <string name="product_category">Categoría</string>
+    <string name="product_price">Precio estimado</string>
+    <string name="product_quantity">Cantidad</string>
+    <string name="add_to_list">Añadir a Lista</string>
+    <string name="product_added">Producto añadido</string>
+    
+    <!-- Categories -->
+    <string name="category_fruits">Frutas y Verduras</string>
+    <string name="category_meat">Carnes y Pescados</string>
+    <string name="category_dairy">Lácteos</string>
+    <string name="category_bakery">Panadería</string>
+    <string name="category_beverages">Bebidas</string>
+    <string name="category_cleaning">Limpieza</string>
+    <string name="category_personal_care">Cuidado Personal</string>
+    <string name="category_other">Otros</string>
+    
+    <!-- Actions -->
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Eliminar</string>
+    <string name="edit">Editar</string>
+    <string name="add">Añadir</string>
+    <string name="search">Buscar</string>
+    <string name="filter">Filtrar</string>
+    
+    <!-- Messages -->
+    <string name="empty_lists">No tienes listas de compras aún</string>
+    <string name="empty_products">No hay productos en esta lista</string>
+    <string name="list_saved">Lista guardada correctamente</string>
+    <string name="list_deleted">Lista eliminada</string>
+    <string name="error_saving">Error al guardar</string>
+    <string name="error_loading">Error al cargar datos</string>
+    
+    <!-- Dialogs -->
+    <string name="confirm_delete">¿Confirmar eliminación?</string>
+    <string name="delete_list_message">Esta acción no se puede deshacer</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+</resources>
